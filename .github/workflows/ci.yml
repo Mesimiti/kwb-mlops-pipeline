@@ -9,6 +9,8 @@ on:
 jobs:
   test-and-validate:
     runs-on: ubuntu-latest
+    env:
+      PYTHONPATH: src:.
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -18,16 +20,16 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Install core dependencies
+      - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install numpy pandas scikit-learn mlflow prefect pytest
+          pip install numpy pandas scikit-learn networkx mlflow prefect fastapi uvicorn streamlit requests pytest
 
       - name: Run unit tests
         run: pytest -v
 
-      - name: Verify CLI help & module imports
+      - name: Verify module compilation & CLI help
         run: |
-          python -m py_compile src/kwb_pipeline.py src/train_bilingual.py src/eda_report.py flows/pipeline_flow.py
+          python -m py_compile src/kwb_pipeline.py src/train_bilingual.py src/eda_report.py src/api.py src/monitor_drift.py flows/pipeline_flow.py
           python src/train_bilingual.py --help
           python flows/pipeline_flow.py --help
