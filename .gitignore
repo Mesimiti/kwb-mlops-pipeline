@@ -1,0 +1,15 @@
+﻿# Virtual environments
+.venv/
+venv/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local tracking & temporary outputs
+mlruns/
+.dvc/cache/
+.dvc/tmp/
+*.log
+.DS_Store
