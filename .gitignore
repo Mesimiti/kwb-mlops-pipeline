@@ -13,3 +13,7 @@ mlruns/
 .dvc/tmp/
 *.log
 .DS_Store
+
+# Local MLflow SQLite database & generated eval artifact
+mlflow.db*
+data/bilingual_eval_samples.json
