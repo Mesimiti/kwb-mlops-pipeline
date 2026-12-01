@@ -9,6 +9,8 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
 RUN pip install --no-cache-dir \
     fastapi \
     uvicorn \
+    streamlit \
+    requests \
     numpy \
     pandas \
     scikit-learn \
@@ -21,6 +23,6 @@ COPY flows/ ./flows/
 COPY tests/ ./tests/
 COPY reports/ ./reports/
 
-EXPOSE 8000
+EXPOSE 8000 8501
 
 CMD ["uvicorn", "src.api:app", "--host", "0.0.0.0", "--port", "8000"]
