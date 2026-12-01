@@ -1,0 +1,26 @@
+{
+  "train": {
+    "split": "train",
+    "row_count": 1378323,
+    "meets_100_sample_floor": true,
+    "duplicate_pairs": 0,
+    "en_words_mean": 13.47,
+    "en_words_median": 10.0,
+    "hi_words_mean": 14.54,
+    "hi_words_median": 11.0,
+    "en_chars_mean": 77.3,
+    "hi_chars_mean": 74.86
+  },
+  "validation": {
+    "split": "validation",
+    "row_count": 520,
+    "meets_100_sample_floor": true,
+    "duplicate_pairs": 0,
+    "en_words_mean": 17.71,
+    "en_words_median": 16.0,
+    "hi_words_mean": 17.9,
+    "hi_words_median": 16.0,
+    "en_chars_mean": 105.03,
+    "hi_chars_mean": 90.77
+  }
+}
