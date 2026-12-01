@@ -1,0 +1,9 @@
+{
+  "evidently_html_generated": false,
+  "reference_rows": 500,
+  "current_rows": 500,
+  "ref_mean_en_words": 3.17,
+  "curr_mean_en_words": 17.61,
+  "ref_abstention_rate": 0.02,
+  "curr_abstention_rate": 0.002
+}
